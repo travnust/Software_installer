@@ -1,30 +1,30 @@
-# Windows Software Installer
+# Software Installer for Windows
 
-A lightweight `.bat` script for automating basic software installation on **Windows 10 / 11**. All installers are downloaded directly from official websites or official CDNs.
- 
-### 📸 Preview <img width="1906" height="1067" alt="image" src="https://github.com/user-attachments/assets/b1e2664f-1563-4ac2-89b3-0b9d581427a7" />
+Fast `.bat` script to download and install essential apps on a fresh **Windows 10 / 11** system. All files come directly from official servers.
 
+<img width="1920" height="1074" alt="image" src="https://github.com/user-attachments/assets/4035ab47-d6e7-40bc-9170-3ee67ee60d30" />
 
-
-### 📦 Included Software
-* **Browsers:** Chrome, Firefox *(replace with yours)*
-* **Utilities:** 7-Zip, VLC, Telegram *(replace with yours)*
-
-### 🚀 Usage
-1. Download `SoftwareDownloader.bat` from [**Releases**](https://github.com).
-2. Right-click the file → **Run as administrator**.
-3. Select the programs you want to install.
-   
-# Автоустановщик программ для Windows
+* Google Chrome, Mozilla Firefox, Yandex Browser
+* 7-Zip, WinRAR, qBittorrent
+* Telegram, Discord, Steam, VLC
+  
+how to run?
+1. Download `SoftwareDownloader.bat` from the [**Releases**](https://github.com) page.
+2. Right-click the file and choose **Run as administrator**.
+3. Pick the software you need from the menu.
 
 
-Простой `.bat`-скрипт для быстрой установки базового софта на **Windows 10 / 11**. Все установщики скачиваются напрямую с официальных сайтов или официальных CDN.
 
-### 📦 Список программ
-* **Браузеры:** Chrome, Firefox *(замените на ваши)*
-* **Утилиты:** 7-Zip, VLC, Telegram *(замените на ваши)*
 
-### 🚀 Как запустить
-1. Скачайте `SoftwareDownloader.bat` из раздела [**Releases**](https://github.com).
-2. Нажмите правой кнопкой мыши на файл → **Запуск от имени администратора**.
-3. Выберите нужные программы в меню.
+# Установщик программ для Windows
+
+Быстрый `.bat`-скрипт для автоматической загрузки и установки базовых программ на чистую **Windows 10 / 11**. Все установщики качаются напрямую с официальных сайтов.
+
+* Google Chrome, Mozilla Firefox, Яндекс Браузер
+* 7-Zip, WinRAR, qBittorrent
+* Telegram, Discord, Steam, VLC
+
+ Как запустить?
+1. Скачайте файл `SoftwareDownloader.bat` на странице [**Releases**](https://github.com).
+2. Нажмите правой кнопкой мыши по файлу → **Запуск от имени администратора**.
+3. Выберите нужные программы в окне скрипта.
