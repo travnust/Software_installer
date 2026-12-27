@@ -4,15 +4,20 @@ Fast `.bat` script to download and install essential apps on a fresh **Windows 1
 
 <img width="1920" height="1074" alt="image" src="https://github.com/user-attachments/assets/4035ab47-d6e7-40bc-9170-3ee67ee60d30" />
 
-* Google Chrome, Mozilla Firefox, Yandex Browser
-* 7-Zip, WinRAR, qBittorrent
-* Telegram, Discord, Steam, VLC
+## Available Software (20 Apps)
+* **Runtimes:** Visual C++ All-in-One, DirectX End-User Runtime
+* **Browsers:** Google Chrome, Mozilla Firefox
+* **System & Hardware:** Rufus, CPU-Z, GPU-Z, HWiNFO
+* **Utilities:** 7-Zip, WinRAR, Notepad++, qBittorrent
+* **Communication & Gaming:** Steam, Discord, Telegram Desktop
+* **Media & Graphics:** VLC Media Player, OBS Studio, Audacity, GIMP, Paint.NET
   
 how to run?
 1. Download `SoftwareDownloader.bat` from the [**Releases**](https://github.com) page.
 2. Right-click the file and choose **Run as administrator**.
 3. Pick the software you need from the menu.
 
+<img width="1916" height="1072" alt="image" src="https://github.com/user-attachments/assets/dd488333-060a-477b-ad12-4bd28029205e" />
 
 
 
@@ -20,9 +25,13 @@ how to run?
 
 Быстрый `.bat`-скрипт для автоматической загрузки и установки базовых программ на чистую **Windows 10 / 11**. Все установщики качаются напрямую с официальных сайтов.
 
-* Google Chrome, Mozilla Firefox, Яндекс Браузер
-* 7-Zip, WinRAR, qBittorrent
-* Telegram, Discord, Steam, VLC
+## Доступные программы (20 программ)
+* **Runtimes:** Visual C++ All-in-One, DirectX End-User Runtime
+* **Browsers:** Google Chrome, Mozilla Firefox
+* **System & Hardware:** Rufus, CPU-Z, GPU-Z, HWiNFO
+* **Utilities:** 7-Zip, WinRAR, Notepad++, qBittorrent
+* **Communication & Gaming:** Steam, Discord, Telegram Desktop
+* **Media & Graphics:** VLC Media Player, OBS Studio, Audacity, GIMP, Paint.NET
 
  Как запустить?
 1. Скачайте файл `SoftwareDownloader.bat` на странице [**Releases**](https://github.com).
