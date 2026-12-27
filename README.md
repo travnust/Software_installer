@@ -1,9 +1,10 @@
 # Windows Software Installer
 
 A lightweight `.bat` script for automating basic software installation on **Windows 10 / 11**. All installers are downloaded directly from official websites or official CDNs.
+ 
+### 📸 Preview <img width="1906" height="1067" alt="image" src="https://github.com/user-attachments/assets/b1e2664f-1563-4ac2-89b3-0b9d581427a7" />
 
-### 📸 Preview
-*(Delete this line, take a screenshot of your running script with Win+Shift+S, and press Ctrl+V here)*
+
 
 ### 📦 Included Software
 * **Browsers:** Chrome, Firefox *(replace with yours)*
